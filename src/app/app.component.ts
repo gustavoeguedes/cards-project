@@ -7,4 +7,8 @@ import { Component } from '@angular/core';
 })
 export class AppComponent {
   title = 'cards-project';
+
+  buttonClicked() {
+    console.log('Button was clicked!');
+  }
 }

@@ -1,0 +1,18 @@
+import { Component, Input } from '@angular/core';
+
+@Component({
+  selector: 'app-card',
+  templateUrl: './card.component.html',
+  styleUrls: ['./card.component.scss']
+})
+export class CardComponent {
+
+  @Input({required: true})
+  planType: string = '';
+
+  @Input({required: true})
+  planPrice: number = 0;
+
+  @Input({required: true})
+  cardColor: 'orange' | 'purple' = 'orange';
+}
